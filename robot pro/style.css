@@ -1,0 +1,192 @@
+.head{
+    background-color: rgb(24, 186, 204);
+    width: 150px;
+    height: 100px;
+    border-radius: 105px 105px 0px 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    margin-bottom: 7px;
+    transition: transform 5s;
+}
+*{
+    background-color: pink;
+}
+.eye1,.eye2{
+    margin: 20px;
+     background-color: whitesmoke;
+     width: 20px;
+     height: 20px;
+     border-radius: 20px;
+}
+
+.robot{
+    border:2px solid rgb(0, 0, 0);
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+      width:460px;
+      height:500px;
+      justify-content: center;
+  
+}
+.body{
+  
+   display: flex;
+   justify-items: center;
+   align-items: center;
+  
+}
+.stom{
+    background-color: rgb(24, 186, 204);
+    height:180px;
+    width:150px;
+    border-radius: 0px 0px 30px 30px ;
+    transition: transform 1s ;
+}
+.lefthand{
+    background-color: rgb(24, 186, 204);
+    height:110px;
+    width:30px;
+    margin:10px; 
+    border-radius: 30px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 1s;
+}
+.rigthhand{
+    background-color: rgb(24, 186, 204);
+    height:110px;
+    width:30px;
+    margin:10px; 
+    border-radius: 30px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 1s;
+}
+.leg{
+    height: 120px;
+    width:150px;
+    display:flex;
+    justify-content: space-around;
+    margin-top: -30px;
+}
+.leftleg,.rightleg{
+    width:35px;
+    height:80px;
+    background-color:  rgb(24, 186, 204);
+   /* margin: 5px;  */
+   border-radius: 0px 0px 20px 20px;
+   transition:transform 1s;
+}
+.robot.eye1{
+    transform: translateX(-50px);
+}
+
+.robot.eye2{
+    transform: translateX(-50px);
+}
+.robot{
+    margin: 20px;
+}
+.robot:hover .head {
+    
+    animation: expandWidth 1s infinite;
+}
+.robot:hover .stom{
+    transform:rotate(360deg)
+}
+.robot:hover .lefthand {
+    animation: lefthand 1s infinite;
+}
+
+.robot:hover .rigthhand{
+    animation: rigthhand 1s infinite;
+}
+
+    .robot:hover .stom{
+    border-radius: 50px 50px 50px 50px;
+    animation: stom 1s infinite;
+}
+@keyframes expandWidth {
+      0% {
+        width: 150px;
+      }
+     50% {
+        width: 180px;
+      }
+      100%{
+        width:150px;
+      }
+    }
+
+@keyframes lefthand {
+    0%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    50%{
+        transform-origin: top center;
+        transform: rotate(90deg);
+    }
+    100%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes rigthhand {
+    0%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    50%{
+        transform-origin: top center;
+        transform: rotate(-90deg);
+    }
+    100%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+}
+
+
+
+
+.robot:hover .leftleg{
+    animation: leg 2s infinite;
+}
+
+@keyframes leg {
+    0%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    50%{
+        transform-origin: top center;
+        transform: rotate(40deg);
+    }
+    100%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+}
+.robot:hover .rightleg{
+    animation:rleg 2s infinite;
+}
+@keyframes rleg{
+    0%{
+        transform-origin: top center;
+        transform:rotate(0deg);
+    }
+    50%{
+        transform-origin: top center;
+        transform:rotate(-40deg);
+    }
+    100%{
+        transform-origin: top center;
+        transform:rotate(0deg);
+    }
+}
